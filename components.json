@@ -211,6 +211,34 @@
     "$type": "color",
     "$value": "{Light.surface.default.default}"
   },
+  "component.pura-agent.background-band": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.300}"
+  },
+  "component.pura-agent.background-base": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.100}"
+  },
+  "component.pura-agent.background-bloom": {
+    "$type": "color",
+    "$value": "{color.primitive.white.1000}"
+  },
+  "component.pura-agent.background-bottom": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.100}"
+  },
+  "component.pura-agent.background-glow": {
+    "$type": "color",
+    "$value": "{color.primitive.rose.clay.200}"
+  },
+  "component.pura-agent.background-lower": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.200}"
+  },
+  "component.pura-agent.background-mid": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.500}"
+  },
   "component.pura-agent.container-surface": {
     "$type": "color",
     "$value": "{Light.content.default.inverse-secondary}"
@@ -694,6 +722,34 @@
   "Dark.component.navigation.surface-nav-default": {
     "$type": "color",
     "$value": "{color.primitive.mist.blue.900}"
+  },
+  "Dark.component.pura-agent.background-band": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.600}"
+  },
+  "Dark.component.pura-agent.background-base": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.800}"
+  },
+  "Dark.component.pura-agent.background-bloom": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.700}"
+  },
+  "Dark.component.pura-agent.background-bottom": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.900}"
+  },
+  "Dark.component.pura-agent.background-glow": {
+    "$type": "color",
+    "$value": "#77584d73"
+  },
+  "Dark.component.pura-agent.background-lower": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.800}"
+  },
+  "Dark.component.pura-agent.background-mid": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.700}"
   },
   "Dark.component.pura-agent.icon-xs-default": {
     "$type": "color",

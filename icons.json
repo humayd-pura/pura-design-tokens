@@ -1,0 +1,26 @@
+{
+  "Light.icon.duotone.base": {
+    "$type": "color",
+    "$value": "{color.primitive.sage.500}"
+  },
+  "Light.icon.duotone.accent": {
+    "$type": "color",
+    "$value": "{color.primitive.sage.900}"
+  },
+  "Dark.icon.duotone.base": {
+    "$type": "color",
+    "$value": "{color.primitive.sage.500}"
+  },
+  "Dark.icon.duotone.accent": {
+    "$type": "color",
+    "$value": "{color.primitive.sage.300}"
+  },
+  "Warm.icon.duotone.base": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.600}"
+  },
+  "Warm.icon.duotone.accent": {
+    "$type": "color",
+    "$value": "{color.primitive.warm.sand.800}"
+  }
+}

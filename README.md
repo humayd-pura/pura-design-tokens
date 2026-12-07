@@ -32,6 +32,7 @@ Design tokens for the Pura Health mobile app. Source of truth is the Figma Desig
 | `primitives.json` | Color scales, unit steps, type ramp, font families, font weights, font sizes, line heights, letter spacing |
 | `semantics.json` | Semantic colors (surface, content, border, health, AI, fitcoin, digital-twin), spacing, radius, border weight |
 | `components.json` | Component-specific tokens (Badge, Button, Card, Chart, Input, etc.) |
+| `icons.json` | Icon colour tokens per Icon mode (Light, Dark, Warm): `icon.duotone.base` and `icon.duotone.accent` for duotone icons |
 | `text-styles.json` | Composite typography tokens (Display, Heading, Body, Label) |
 | `effects.json` | Shadows, gradients, and blur effects |
 | `motion.json` | Easing curves, durations, and delays with iOS/Android platform values |
