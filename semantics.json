@@ -501,7 +501,7 @@
   },
   "Light.content.warm.secondary": {
     "$type": "color",
-    "$value": "{color.primitive.warm.sand.800}"
+    "$value": "{color.primitive.warm.sand.600}"
   },
   "Dark.surface.canvas.base": {
     "$type": "color",
@@ -613,7 +613,7 @@
   },
   "Dark.surface.brand.default": {
     "$type": "color",
-    "$value": "{color.primitive.mist.blue.400}"
+    "$value": "{color.primitive.mist.blue.800}"
   },
   "Dark.surface.brand.pressed": {
     "$type": "color",

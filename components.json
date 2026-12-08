@@ -437,7 +437,7 @@
   },
   "component.tracker-card.day-done": {
     "$type": "color",
-    "$value": "{color.primitive.warm.sand.600}"
+    "$value": "{color.primitive.mist.blue.400}"
   },
   "component.tracker-card.day-missed": {
     "$type": "color",
@@ -859,6 +859,10 @@
     "$type": "color",
     "$value": "{Light.surface.tint.inverse-soft}"
   },
+  "component.tutorial-card.surface": {
+    "$type": "color",
+    "$value": "{Light.surface.default.default}"
+  },
   "Dark.component.carousel-indicator.default-edge": {
     "$type": "color",
     "$value": "{Dark.surface.tint.muted}"
@@ -901,7 +905,7 @@
   },
   "Dark.component.tracker-card.day-done": {
     "$type": "color",
-    "$value": "{color.primitive.warm.sand.600}"
+    "$value": "{color.primitive.mist.blue.300}"
   },
   "Dark.component.tracker-card.day-missed": {
     "$type": "color",
@@ -910,5 +914,9 @@
   "Dark.component.tracker-card.day-upcoming-border": {
     "$type": "color",
     "$value": "{Dark.border.default.inverse-medium}"
+  },
+  "Dark.component.tutorial-card.surface": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.900}"
   }
 }
