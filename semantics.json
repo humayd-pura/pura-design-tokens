@@ -613,7 +613,7 @@
   },
   "Dark.surface.brand.default": {
     "$type": "color",
-    "$value": "{color.primitive.mist.blue.800}"
+    "$value": "{color.primitive.mist.blue.400}"
   },
   "Dark.surface.brand.pressed": {
     "$type": "color",
