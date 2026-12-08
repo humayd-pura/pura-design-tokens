@@ -859,9 +859,13 @@
     "$type": "color",
     "$value": "{Light.surface.tint.inverse-soft}"
   },
-  "component.tutorial-card.surface": {
+  "component.card.tutorial-surface": {
     "$type": "color",
     "$value": "{Light.surface.default.default}"
+  },
+  "component.card.check-in-surface": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.900}"
   },
   "Dark.component.carousel-indicator.default-edge": {
     "$type": "color",
@@ -915,8 +919,12 @@
     "$type": "color",
     "$value": "{Dark.border.default.inverse-medium}"
   },
-  "Dark.component.tutorial-card.surface": {
+  "Dark.component.card.tutorial-surface": {
     "$type": "color",
     "$value": "{color.primitive.mist.blue.900}"
+  },
+  "Dark.component.card.check-in-surface": {
+    "$type": "color",
+    "$value": "{color.primitive.mist.blue.800}"
   }
 }
